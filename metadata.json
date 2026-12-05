@@ -1,0 +1,6 @@
+{
+  "name": "University of Lahore (UOL) - Smart Campus Lost & Found Portal",
+  "description": "Dynamic full-stack Lost & Found portal for students, faculty, and campus staff at the University of Lahore (UOL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

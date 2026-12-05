@@ -1,0 +1,20 @@
+{
+  "name": "uol-lost-and-found-portal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "University of Lahore (UOL) - Smart Campus Lost & Found Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test.js",
+    "build": "node -e \"const fs=require('fs'); if(!fs.existsSync('server.js')||!fs.existsSync('public/index.html')){process.exit(1);} console.log('UOL Lost & Found Portal assets verified.');\"",
+    "lint": "node --check server.js && node --check test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
